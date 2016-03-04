@@ -3,7 +3,7 @@ This page is used to list features, ideas for an Angular2 Eclipse plugins.
 # TypeScript IDE
 
 As Angular2 is based on TypeScript, we need an Eclipse Plugin for TypeScript. 
-It exists today TypEcs and Eclipse, but I have decided to create my own Eclipse Plugin for TypeScript https://github.com/angelozerr/typescript.java based on JSDT Editor and tsserver. See https://github.com/angelozerr/typescript.java#eclipse for more information.
+It exists today TypEcs and Eclipse TypeScript, but I have decided to create my own Eclipse Plugin for TypeScript https://github.com/angelozerr/typescript.java based on JSDT Editor and tsserver. See https://github.com/angelozerr/typescript.java#eclipse for more information.
 
 This plugin looks like VSCode integration for TypeScript. Microsoft guys are working on Angular2 features https://github.com/Microsoft/TypeScript/issues/6508 and you will see an ansewone demo with Angular2. I'm  very excited that this plugin will be available to integrate it inside Angular2 Eclipse.
 
