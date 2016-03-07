@@ -21,3 +21,6 @@ As Angular2 uses *, [], () as attributes syntax, WTP HTML Editor doesn't support
 
 It should be cool to have HTML syntax coloration for @Component/template but JSDT Editor doesn't support the override of the syntax coloration. I hope JSDT Editor (or Platform) will provide an extension point to override syntax coloration. My idea is to do like VSCode, Atom and use TextMate grammar for syntax coloration. See https://github.com/angelozerr/angular2-eclipse/issues/2
 
+# angular2-cli integration
+
+Integrate angular2-cli with a Console? with a Wizards? See https://github.com/angelozerr/angular2-eclipse/issues/4
