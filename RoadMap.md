@@ -2,11 +2,12 @@ This page is used to list features, ideas for an Angular2 Eclipse plugins.
 
 # Eclipse Neon
 
-Angular2 Eclipse will be based on Eclipse Neon hich provides:
+Angular2 Eclipse will be based on Eclipse Neon which provides:
 
+ * support for *, [, ], (, ) characters for HTML attributes. See https://github.com/angelozerr/angular2-eclipse/issues/1
  * custom HTML validator (helpful to support validation for Angular2 attributes, elements directive)
  * JSON Editor (helpful for tsconfig.json, etc)
- * a node.js commons/cli (helpful to launch angwular-cli)
+ * a node.js commons/cli (helpful to launch angwular-cli) See https://github.com/angelozerr/angular2-eclipse/issues/4
 
 # TypeScript IDE
 
