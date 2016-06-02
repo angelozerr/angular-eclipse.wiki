@@ -1,0 +1,1 @@
+See https://github.com/angelozerr/typescript.java/wiki/Editor-Features
