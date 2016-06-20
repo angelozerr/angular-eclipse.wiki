@@ -2,8 +2,10 @@
 - **Angular2 IDE**
     - [Getting Started](Getting-Started)
     - [Installation Update Site](Installation-Update-Site)
-  - **Editors**    
+  - **Editors**
     - [HTML Editor](HTML-Editor)    
-    - [TypeScript Editor](TypeScript-Editor)    
+    - [TypeScript Editor](TypeScript-Editor)
+  - **Generator** 
+    - [angular-cli](Angular-Cli)         
 - **New and Noteworthy**
     - [1.0.0](New-and-Noteworthy-1.0.0)
