@@ -5,7 +5,8 @@
   - **Editors**
     - [HTML Editor](HTML-Editor)    
     - [TypeScript Editor](TypeScript-Editor)
-  - **Generator** 
-    - [angular-cli](Angular-Cli)         
+  - [angular-cli](Angular-Cli) 
+    - [With Terminal](ngTerminal)
+    - [With Wizards](ngWizards)
 - **New and Noteworthy**
     - [1.0.0](New-and-Noteworthy-1.0.0)
