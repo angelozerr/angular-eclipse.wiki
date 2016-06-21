@@ -4,7 +4,7 @@ When you install Eclipse JEE distribution, it provides a `Local Terminal`:
 
 ![Terminal Toolbar](images/TerminalToolbar.png)
 
-You can use `Local Terminal` to consumes angular-cli (see [AngularCli](AngularCli) to know the prerequisites)
+You can use `Local Terminal` to consumes angular-cli (see [angular-cli](AngularCLI) to know the prerequisites)
 
 ![Local Terminal](images/LocalTerminal.png)
 
