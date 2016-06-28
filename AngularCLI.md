@@ -11,3 +11,4 @@ Angular2 IDE provides 2 means to consume [angular-cli](https://github.com/angula
 
  * with a [Terminal](ngTerminal) which is integrated when you install Eclipse JEE Distribution.
  * with [Eclipse Wizards](ngWizards).
+ * with [Eclipse Launches](ngLaunches).
