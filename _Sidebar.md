@@ -8,5 +8,6 @@
   - [angular-cli](AngularCLI) 
     - [With Terminal](ngTerminal)
     - [With Wizards](ngWizards)
+    - [With Launches](ngLanches)
 - **New and Noteworthy**
     - [1.0.0](New-and-Noteworthy-1.0.0)
