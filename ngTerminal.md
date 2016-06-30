@@ -26,7 +26,10 @@ Start the Web Browser.
 
 ![ng Serve](images/ngServeDemo.gif)
 
-You can use too [ng launches](ngLaunches) do do that.
+Please note that:
+
+ * you can use too [ng launches](ngLaunches) do start server.
+ * if you wish to customize port, live reloading of server, you can do it with [.ember-cli](AngularCLI#ember-cli) file.
 
 ## ng generate
 

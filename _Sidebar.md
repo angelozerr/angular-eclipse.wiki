@@ -5,6 +5,8 @@
   - **Editors**
     - [HTML Editor](HTML-Editor)    
     - [TypeScript Editor](TypeScript-Editor)
+    - [Angular CLI Editor](AngularCLI#angular-clijson)
+    - [Ember CLI Editor](AngularCLI#ember-cli)
   - [angular-cli](AngularCLI) 
     - [With Terminal](ngTerminal)
     - [With Wizards](ngWizards)
