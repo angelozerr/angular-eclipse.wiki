@@ -12,4 +12,5 @@
     - [With Wizards](ngWizards)
     - [With Launches](ngLaunches)
 - **New and Noteworthy**
+    - [1.1.0](New-and-Noteworthy-1.1.0)
     - [1.0.0](New-and-Noteworthy-1.0.0)

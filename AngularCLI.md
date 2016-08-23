@@ -13,7 +13,7 @@ After that you can benefit with `ng` command (ex: `ng new myproject` to generate
 
 It is recommended to use [angular-cli](https://github.com/angular/angular-cli) when you wish to generate an Angular2 project, components, services, etc because it follow the whole Angular2 recommendations and provides command like `ng serve` which starts your application with a server which supports Live Reloading (if you change your CSS, ts files in your Eclipse workspace, the browser is refreshed with your changes).
 
-Angular2 IDE provides 2 means to consume [angular-cli](https://github.com/angular/angular-cli):
+Angular2 IDE provides 3 means to consume [angular-cli](https://github.com/angular/angular-cli):
 
  * with a [Terminal](ngTerminal) which is integrated when you install Eclipse JEE Distribution.
  * with [Eclipse Wizards](ngWizards).
