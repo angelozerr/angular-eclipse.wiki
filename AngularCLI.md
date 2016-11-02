@@ -26,11 +26,17 @@ Angular CLI configuration is done with:
  * `angular-cli.json` to customize Angular CLI.
  * `.ember-cli` to customize server (port of the server, live reloading port, etc).
  
- Angular2 Eclipse provides an editor for those configuration files.
+Angular2 Eclipse provides an editor for those configuration files.
  
 ### angular-cli.json
 
-Angular2 Eclipse provides support for `angular-cli.json` with completion:
+Angular2 Eclipse provides an `angular-cli.json` editor composed with 2 pages:
+
+ * `Overview Page` which provides a toolbar to run ng commands:
+
+![Angular CLI Editor](images/AngularCLIEditorOverviewPage.png)
+ 
+ * `Source Page` which uses WTP JSON Editor and provides completion:
 
 ![Angular CLI Editor](images/AngularCLIEditor.png)
 
