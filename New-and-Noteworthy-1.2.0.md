@@ -16,16 +16,26 @@ If your project is an Angular CLI project, you can use `New contextual menu` to 
 
 ![Angular2 Perspective New Menu](images/Angular2PerspectiveNewContextualMenu.png)
 
-# Module Wizard
+# Wizards
 
-This version adds a new Wizard for Module-Generation.  
+## Module Wizard
+
+This version adds a new Wizard for `Module`-Generation.
+
+![Module Wizard](images/ngWizardGenerateModulePage.png)
+  
 Like the other Wizards, it only works, if your project is an Angular CLI project.  
-Fill in the name and optionally check the "Routing"-Flag, if you want to create a Routing-Module.
 
-# Project Parameters
+Fill in the name and optionally check the `Routing`-Flag, if you want to create a Routing-Module.
 
-It is now possible to configure the project inside the "Angular2 Project"-Wizard.  
-The configurations will be passed to the "ng new"-Command as parameters.  
+## Project Parameters
+
+It is now possible to configure the project inside the `Angular2 Project`-Wizard.
+
+![Project Parameters](images/ngWizardNewAngular2ProjectParameters.png)
+  
+The configurations will be passed to the `ng new`-Command as parameters.
+  
 Following parameters can be set inside the Wizard:
 
 * skip-npm
