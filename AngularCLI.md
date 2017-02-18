@@ -5,7 +5,7 @@
  * installation of [node.js](https://nodejs.org/).
  * installation of angular-cli with:
  
- `npm install -g angular-cli`. 
+ `npm install -g @angular/cli`. 
  
 ## ng commands
 
