@@ -40,3 +40,14 @@ Refresh the generated component, etc
 Refresh the "dist" folder.
 
 You can use too [ng launches](ngLaunches) do do that.
+
+# Terminal Debug
+
+If the use of terminal doesn't work (ex: doesn't create the Eclipse Project after a ng new), please create an issue [here](https://github.com/angelozerr/typescript.java/issues):
+
+ * by explaining what you try to do (ex: use of Angular2 Project wizard doesn't refresh the project).
+ * and adding Terminal trace in the issue.
+ 
+To have terminal trace, you can open the View `Terminal Debug` with `Window / Show View / Other...`. After that when you generate an Angular2 Project with wizard (which opens a terminal), or you type command in terminal, the `Terminal Debug` view should display terminal traces.
+
+![Terminal Debug View](images/TerminalDebugView.png)
