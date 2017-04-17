@@ -18,6 +18,8 @@ If your project is an Angular CLI project, you can use `New contextual menu` to 
 
 # Wizards
 
+Wizard now uses terminal to execute ng.
+
 ## Module Wizard
 
 This version adds a new Wizard for `Module`-Generation.
@@ -50,4 +52,5 @@ Following parameters can be set inside the Wizard:
 * inline-template
 
 # typescript.java
+
 See [New and Noteworthy 1.2.0](https://github.com/angelozerr/typescript.java/wiki/New-and-Noteworthy-1.2.0) of typescript.java.
