@@ -8,4 +8,4 @@ Angular2 Eclipse requires `Eclipse JEE Neon` installation.
 
 # Installation
 
-See [Installation Update Site](Installation Update Site)
+See [Installation Update Site](Installation-Update-Site)
