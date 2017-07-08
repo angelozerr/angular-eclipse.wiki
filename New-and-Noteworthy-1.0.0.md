@@ -1,6 +1,6 @@
 # New and Noteworthy 1.0.0
 
-Here's a list of the most noteworthy things in the typescript.java `1.0.0` release which is available for download since 23/08/2016. You can see [issues for 1.0.0](https://github.com/angelozerr/angular2-eclipse/milestones/1.0.0)
+Here's a list of the most noteworthy things in the Angular Eclipse `1.0.0` release which is available for download since 23/08/2016. You can see [issues for 1.0.0](https://github.com/angelozerr/angular2-eclipse/milestones/1.0.0)
 
 # TypeScript Features
 
