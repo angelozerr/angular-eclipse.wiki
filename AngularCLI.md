@@ -1,6 +1,6 @@
 # Angular CLI
 
-[angular-cli](https://github.com/angular/angular-cli) is a wonderful CLI tooling to generate an Angular2 project, components, services, etc, start a server, etc. The use of this project requires:
+[angular-cli](https://github.com/angular/angular-cli) is a wonderful CLI tool to generate Angular2 projects, components, and services, as well as administrative functions like starting a local server. The use of this project requires:
 
  * installation of [node.js](https://nodejs.org/).
  * installation of angular-cli with:
@@ -9,9 +9,9 @@
  
 ## ng commands
 
-After that you can benefit with `ng` command (ex: `ng new myproject` to generate an Angular2 project)  
+After that you can begin exploring with the `ng` command (ex: `ng new myproject` to generate an Angular2 project).
 
-It is recommended to use [angular-cli](https://github.com/angular/angular-cli) when you wish to generate an Angular2 project, components, services, etc because it follow the whole Angular2 recommendations and provides command like `ng serve` which starts your application with a server which supports Live Reloading (if you change your CSS, ts files in your Eclipse workspace, the browser is refreshed with your changes).
+It is recommended to use [angular-cli](https://github.com/angular/angular-cli) when you wish to generate an Angular2 project, components, services, etc because it follows the Angular2 recommendations and provides commands like `ng serve` which starts your application with a server which supports Live Reloading (if you change your CSS or ts files in your Eclipse workspace, the browser is refreshed with your changes).
 
 Angular2 IDE provides 3 means to consume [angular-cli](https://github.com/angular/angular-cli):
 
