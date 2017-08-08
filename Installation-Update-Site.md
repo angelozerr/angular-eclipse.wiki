@@ -8,14 +8,14 @@ You can install `Angular Eclipse` with 3 means:
  
 # Installation - Update Site
 
-At first Angular2 Eclipse requires `Eclipse JEE Neon` installation. Angular2 Eclipse provides 2 Update Site for install it :
+At first Angular Eclipse requires `Eclipse JEE Neon` installation. Angular Eclipse provides 2 Update Site for install it :
 
  * use http://oss.opensagres.fr/angular2-eclipse/1.3.0/ if you wish to install the last release of Angular2 Eclipse.
- * http://oss.opensagres.fr/angular2-eclipse/1.4.0-SNAPSHOT/ if you wish to install the current version of Angular Eclipse which is not released. 
+ * use http://oss.opensagres.fr/angular-eclipse/snapshot/ if you wish to install the current version of Angular Eclipse which is not released. 
 
 ## 1.4.0-SNAPSHOT (snapshot)
 
-Update site for `1.4.0-SNAPSHOT` is available at http://oss.opensagres.fr/angular2-eclipse/1.4.0-SNAPSHOT/
+Update site for `1.4.0-SNAPSHOT` is available at http://oss.opensagres.fr/angular-eclipse/snapshot/
 
 See [New and Noteworthy](New-and-Noteworthy-1.4.0) for more information.
 
