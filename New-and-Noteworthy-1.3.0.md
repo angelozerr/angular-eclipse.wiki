@@ -22,7 +22,7 @@ To benefit with that:
   "compilerOptions": {
     ...
     "plugins": [
-      { "name": "tslint-language-service"}
+      { "name": "@angular/language-service"}
     ]
   }
 }
